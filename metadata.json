@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Honeypot Scammer Detection",
+  "description": "An agentic honeypot designed to detect scams and extract intelligence from bad actors using an adaptive naive persona.",
+  "requestFramePermissions": []
+}
